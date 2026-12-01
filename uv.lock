@@ -34,7 +34,7 @@ wheels = [
 ]
 
 [[package]]
-name = "bandcamp-sync"
+name = "bandcamp-dj-sync"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
